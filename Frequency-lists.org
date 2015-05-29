@@ -24,6 +24,7 @@ The output looks like this:
    <lemma n="ἐν" count="2737"/>
    <lemma n="ἐγώ" count="2574"/>
    <lemma n="εἰμί" count="2457"/>
+<!-- !!! SNIP !!! -->
 #+END_EXAMPLE
 
 To compute frequencies from the GBI trees, use this query:
