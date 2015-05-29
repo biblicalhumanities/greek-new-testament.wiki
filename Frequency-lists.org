@@ -1,0 +1,41 @@
+For the lowfat syntax trees, the following XQuery generates a frequency list:
+
+#+BEGIN_EXAMPLE
+<frequency>
+{
+  for $w in //w
+  let $lemma := $w/@lemma
+  group by $lemma
+  order by count($w) descending
+  return <lemma n="{$lemma}" count="{count($w)}"/>
+}
+</frequency>
+#+END_EXAMPLE
+
+The output looks like this:
+
+#+BEGIN_EXAMPLE
+<frequency>
+   <lemma n="ὁ" count="19805"/>
+   <lemma n="καί" count="8977"/>
+   <lemma n="αὐτός" count="5061"/>
+   <lemma n="σύ" count="2896"/>
+   <lemma n="δέ" count="2767"/>
+   <lemma n="ἐν" count="2737"/>
+   <lemma n="ἐγώ" count="2574"/>
+   <lemma n="εἰμί" count="2457"/>
+#+END_EXAMPLE
+
+To compute frequencies from the GBI trees, use this query:
+
+#+BEGIN_EXAMPLE
+<frequency>
+{
+  for $w in //Node[empty(Node)]
+  let $lemma := $w/@UnicodeLemma
+  group by $lemma
+  order by count($w) descending
+  return <lemma n="{$lemma}" count="{count($w)}"/>
+}
+</frequency>
+#+END_EXAMPLE
