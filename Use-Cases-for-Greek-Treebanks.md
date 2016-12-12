@@ -26,4 +26,3 @@ Use headers to create separate categories.
 # Word Order (VO, OV, VSO, SVO, etc.)
 - see http://www.hf.uio.no/ifikk/english/research/projects/proiel/Activities/proiel/publications/haug-nijmegen.pdf
 
-Thanks for this link
